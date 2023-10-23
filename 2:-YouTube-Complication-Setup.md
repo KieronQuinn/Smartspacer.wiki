@@ -46,7 +46,9 @@ In order to set up the YouTube Complication, you need an API key for YouTube, an
 1. Navigate to the channel you want to get the ID for
 2. Select the About tab
 3. Click the share icon, and then "Copy channel ID"
+
 ![](https://i.imgur.com/llmfoDZ.png)
+
 4. Paste the channel ID into the YouTube Complication for Smartspacer as required and save. The UI should update to show the information for the channel you have selected
 
 ### App
@@ -54,11 +56,11 @@ In order to set up the YouTube Complication, you need an API key for YouTube, an
 1. Navigate to the channel you want to get the ID for
 2. Open the options menu and select Share
 
-![](https://i.imgur.com/jY2qzNH.png)
+![](https://i.imgur.com/jY2qzNHl.png)
 
 3. From the share sheet, select Copy Link
 
-![](https://i.imgur.com/wB3AKTv.png)
+![](https://i.imgur.com/wB3AKTvl.png)
 
 4. Open a browser of your choice, paste the link and go to it
 5. Follow the Desktop steps above, from step 2. You may need to enable desktop mode in your browser to get the desktop UI.
