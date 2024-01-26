@@ -7,9 +7,11 @@ Unlike Native Smartspace, it only allows a title, subtitle and sometimes a secon
 OEM Smartspace implementations are done by OEMs, and as a result they can look quite different from each other. This can also result in differences in functionality, for example on OnePlus devices OEM Smartspace on the lock screen may not appear unless there is **both** a Target and Complication available. In some cases, you may also find that Complications are not clickable, this unfortunately cannot be fixed by Smartspacer.
 
 [![OnePlus' Implementation of OEM Smartspace](https://i.imgur.com/nwZZ1Zbl.png)](https://i.imgur.com/nwZZ1Zb.png)
+
 OnePlus' Implementation of OEM Smartspace on their Lock Screen / Always on Display
 
 [![Google's previous implementation of OEM Smartspace on Rootless Pixel Launcher](https://i.imgur.com/Y935Pk9l.png)](https://i.imgur.com/Y935Pk9.png)
+
 Google's previous implementation of OEM Smartspace on Rootless Pixel Launcher
 
 ## Enabling OEM Smartspace
